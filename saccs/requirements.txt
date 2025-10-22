@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+streamlit
+plotly
+fpdf
+# Mininet needs to be installed separately. It is not a pip package.
+# On Ubuntu/Debian: sudo apt-get install mininet
